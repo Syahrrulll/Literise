@@ -26,3 +26,8 @@ Thumbs.db
 .vercel
 
 .vercel
+
+# --- tambahan audit README ---
+.env copy
+.env.development.local
+.env.*.local
